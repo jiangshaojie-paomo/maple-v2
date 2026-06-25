@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MAPLE_CVD 图标设计预览</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#F4F6F9;color:#1F2329;padding:24px;line-height:1.6}
+  h1{font-size:22px;margin-bottom:6px}
+  .sub{color:#6B7280;font-size:14px;margin-bottom:24px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px;max-width:1100px}
+  .card{background:#fff;border-radius:16px;padding:20px;box-shadow:0 2px 8px rgba(20,30,50,.06)}
+  .card .icon-wrap{display:flex;justify-content:center;align-items:center;height:160px;background:linear-gradient(135deg,#F4F6F9,#EAECEF);border-radius:12px;margin-bottom:14px}
+  .card img{width:128px;height:128px;border-radius:28px;box-shadow:0 6px 18px rgba(0,0,0,.15)}
+  .card h3{font-size:16px;margin-bottom:4px}
+  .card .label{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:10px;background:#EEF4FF;color:#2D6CDF;margin-bottom:8px}
+  .card .label.main{background:#E6F4EA;color:#2F9E44}
+  .card p{font-size:12.5px;color:#6B7280}
+  .palette{display:flex;gap:6px;margin-top:10px}
+  .palette span{width:18px;height:18px;border-radius:4px;border:1px solid rgba(0,0,0,.08)}
+  .note{margin-top:24px;padding:16px;background:#fff;border-radius:12px;border-left:4px solid #2D6CDF;font-size:13px;color:#3A4250;max-width:1100px}
+</style>
+</head>
+<body>
+  <h1>MAPLE_CVD APP 图标设计方案</h1>
+  <p class="sub">Management Platform for animal Experiments on CerebroVascular Diseases · 共 5 款设计</p>
+  <div class="grid">
+    <div class="card">
+      <div class="icon-wrap"><img src="assets/icons/icon-design-a.svg" alt="A"></div>
+      <span class="label main">主图标</span>
+      <h3>A · 枫叶脑</h3>
+      <p>枫叶造型融入脑沟回纹路，呼应 MAPLE_CVD 命名（枫叶）与脑血管疾病主题（脑），品牌识别度最高。</p>
+      <div class="palette"><span style="background:#2D6CDF"></span><span style="background:#1F5BC4"></span><span style="background:#fff"></span></div>
+    </div>
+    <div class="card">
+      <div class="icon-wrap"><img src="assets/icons/icon-design-b.svg" alt="B"></div>
+      <span class="label">备选</span>
+      <h3>B · M十字</h3>
+      <p>字母 M（MAPLE 首字母）与医疗十字结合，简洁现代，适合扁平化设计风格，强调医疗属性。</p>
+      <div class="palette"><span style="background:#7C5CFC"></span><span style="background:#5B3FD6"></span><span style="background:#fff"></span></div>
+    </div>
+    <div class="card">
+      <div class="icon-wrap"><img src="assets/icons/icon-design-c.svg" alt="C"></div>
+      <span class="label">备选</span>
+      <h3>C · 脑神经网络</h3>
+      <p>脑轮廓内嵌神经网络节点与连接线，象征神经科学研究，科技感强，适合学术场景。</p>
+      <div class="palette"><span style="background:#1098AD"></span><span style="background:#0B7A8E"></span><span style="background:#fff"></span></div>
+    </div>
+    <div class="card">
+      <div class="icon-wrap"><img src="assets/icons/icon-design-d.svg" alt="D"></div>
+      <span class="label">备选</span>
+      <h3>D · 脑电脉搏</h3>
+      <p>脑电波/脉搏线构成脑形轮廓，象征脑功能监测与生命体征，动感强烈，识别度高。</p>
+      <div class="palette"><span style="background:#E8590C"></span><span style="background:#C7440A"></span><span style="background:#fff"></span></div>
+    </div>
+    <div class="card">
+      <div class="icon-wrap"><img src="assets/icons/icon-design-e.svg" alt="E"></div>
+      <span class="label">备选</span>
+      <h3>E · 极简鼠</h3>
+      <p>极简大鼠剪影，直观表达实验动物主题，亲和力强，适合面向动物实验人员的工具定位。</p>
+      <div class="palette"><span style="background:#2F9E44"></span><span style="background:#237A33"></span><span style="background:#fff"></span></div>
+    </div>
+  </div>
+  <div class="note">
+    <b>设计说明：</b>5 款图标均采用 192×192 viewBox 的 SVG 矢量格式，圆角矩形（rx=42）适配 iOS/Android 圆角图标规范。
+    主图标采用方案 A（枫叶脑），兼顾品牌名 MAPLE 与脑血管疾病主题。其余方案可在设置页"主题与图标"中切换。
+    所有图标已通过 PWA manifest 配置，支持添加到主屏幕。
+  </div>
+</body>
+</html>

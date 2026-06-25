@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C5CFC"/>
+      <stop offset="1" stop-color="#5B3FD6"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="42" fill="url(#bg)"/>
+  <!-- 字母 M -->
+  <path d="M48 138 L48 64 L96 100 L144 64 L144 138" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 医疗十字 (叠加在M中间) -->
+  <g fill="#fff" transform="translate(96 122)">
+    <rect x="-5" y="-12" width="10" height="24" rx="2"/>
+    <rect x="-12" y="-5" width="24" height="10" rx="2"/>
+  </g>
+</svg>

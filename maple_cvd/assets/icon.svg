@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2D6CDF"/>
+      <stop offset="1" stop-color="#1F5BC4"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="42" fill="url(#bg)"/>
+  <!-- 枫叶 -->
+  <g fill="#fff" transform="translate(96 96)">
+    <path d="M0,-58 L8,-38 L26,-44 L20,-26 L40,-22 L26,-8 L42,4 L24,8 L30,28 L12,22 L8,42 L0,32 L-8,42 L-12,22 L-30,28 L-24,8 L-42,4 L-26,-8 L-40,-22 L-20,-26 L-26,-44 L-8,-38 Z" opacity="0.95"/>
+  </g>
+  <!-- 脑沟回 (叠加在枫叶上) -->
+  <g fill="none" stroke="#2D6CDF" stroke-width="2.4" stroke-linecap="round" transform="translate(96 96)">
+    <path d="M-18,-8 Q-10,-14 -2,-8 Q6,-2 14,-8"/>
+    <path d="M-14,4 Q-6,-2 2,4 Q10,10 18,4"/>
+    <path d="M-10,16 Q-2,10 6,16 Q14,22 22,16"/>
+  </g>
+</svg>

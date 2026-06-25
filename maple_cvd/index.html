@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#2D6CDF">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="MAPLE_CVD">
+<meta name="description" content="MAnagement PLatform for animal Experiments on CerebroVascular Diseases - 脑血管病动物实验管理平台">
+<title>MAPLE_CVD · 脑血管病动物实验管理</title>
+<link rel="icon" href="./assets/icon.svg">
+<link rel="apple-touch-icon" href="./assets/icons/icon-design-a.svg">
+<link rel="manifest" href="./manifest.json">
+<link rel="stylesheet" href="./css/app.css">
+<link rel="stylesheet" href="./css/components.css">
+</head>
+<body>
+<div class="app">
+  <header class="appbar">
+    <button class="back" id="btnBack" hidden>‹</button>
+    <h1 id="appTitle">首页</h1>
+  </header>
+  <main class="view" id="view"></main>
+  <nav class="tabbar">
+    <a href="#/home" data-tab="home"><span class="ico">🏠</span>首页</a>
+    <a href="#/animals" data-tab="animals"><span class="ico">🐭</span>动物</a>
+    <a href="#/tasks" data-tab="tasks"><span class="ico">📋</span>任务</a>
+    <a href="#/data" data-tab="data"><span class="ico">📊</span>数据</a>
+    <a href="#/settings" data-tab="settings"><span class="ico">⚙️</span>设置</a>
+  </nav>
+</div>
+<div id="modalRoot"></div>
+<div id="toastRoot"></div>
+<script src="./js/store.js"></script>
+<script src="./js/ui.js"></script>
+<script src="./js/charts.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>

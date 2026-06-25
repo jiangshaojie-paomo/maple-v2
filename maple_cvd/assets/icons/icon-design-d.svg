@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E8590C"/>
+      <stop offset="1" stop-color="#C7440A"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="42" fill="url(#bg)"/>
+  <!-- 脑电波脉搏线形成脑形 -->
+  <path d="M40 96 Q52 96 56 84 Q60 72 68 84 Q72 92 80 80 Q84 72 92 88 Q96 96 100 88 Q108 72 112 84 Q116 92 124 80 Q128 72 136 88 Q140 96 148 84 Q152 76 156 96" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 上半脑叶 -->
+  <path d="M48 76 Q60 50 96 48 Q132 50 144 76" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <!-- 下半脑叶 -->
+  <path d="M52 116 Q64 138 96 140 Q128 138 140 116" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <!-- 中线 -->
+  <line x1="96" y1="48" x2="96" y2="140" stroke="#fff" stroke-width="2" opacity="0.4" stroke-dasharray="3 4"/>
+</svg>

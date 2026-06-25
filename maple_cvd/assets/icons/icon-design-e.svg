@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2F9E44"/>
+      <stop offset="1" stop-color="#237A33"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="42" fill="url(#bg)"/>
+  <!-- 极简鼠形 -->
+  <g fill="#fff">
+    <!-- 耳朵 -->
+    <circle cx="72" cy="76" r="18"/>
+    <circle cx="120" cy="76" r="18"/>
+    <!-- 身体 -->
+    <ellipse cx="96" cy="116" rx="44" ry="36"/>
+    <!-- 鼻子 -->
+    <circle cx="96" cy="122" r="6" fill="#2F9E44"/>
+  </g>
+  <!-- 尾巴 -->
+  <path d="M140 116 Q164 120 162 142 Q160 156 148 156" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- 眼睛 -->
+  <circle cx="84" cy="108" r="3" fill="#2F9E44"/>
+  <circle cx="108" cy="108" r="3" fill="#2F9E44"/>
+</svg>

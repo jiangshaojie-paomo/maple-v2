@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1098AD"/>
+      <stop offset="1" stop-color="#0B7A8E"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="42" fill="url(#bg)"/>
+  <!-- 脑轮廓 -->
+  <path d="M96 38 C70 38 56 54 56 76 C44 80 40 96 48 108 C42 120 50 136 64 138 C70 150 86 152 96 144 C106 152 122 150 128 138 C142 136 150 120 144 108 C152 96 148 80 136 76 C136 54 122 38 96 38 Z" fill="#fff" opacity="0.95"/>
+  <!-- 神经网络节点 -->
+  <g fill="#1098AD">
+    <circle cx="78" cy="72" r="4"/>
+    <circle cx="114" cy="72" r="4"/>
+    <circle cx="68" cy="96" r="4"/>
+    <circle cx="96" cy="88" r="5"/>
+    <circle cx="124" cy="96" r="4"/>
+    <circle cx="80" cy="118" r="4"/>
+    <circle cx="112" cy="118" r="4"/>
+    <circle cx="96" cy="128" r="4"/>
+  </g>
+  <!-- 神经连接线 -->
+  <g stroke="#1098AD" stroke-width="1.8" fill="none" opacity="0.7">
+    <line x1="78" y1="72" x2="96" y2="88"/>
+    <line x1="114" y1="72" x2="96" y2="88"/>
+    <line x1="68" y1="96" x2="96" y2="88"/>
+    <line x1="124" y1="96" x2="96" y2="88"/>
+    <line x1="96" y1="88" x2="80" y2="118"/>
+    <line x1="96" y1="88" x2="112" y2="118"/>
+    <line x1="96" y1="88" x2="96" y2="128"/>
+    <line x1="80" y1="118" x2="96" y2="128"/>
+    <line x1="112" y1="118" x2="96" y2="128"/>
+    <line x1="68" y1="96" x2="80" y2="118"/>
+    <line x1="124" y1="96" x2="112" y2="118"/>
+  </g>
+</svg>

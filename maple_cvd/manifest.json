@@ -1,0 +1,24 @@
+{
+  "name": "MAPLE_CVD - 脑血管病动物实验管理平台",
+  "short_name": "MAPLE_CVD",
+  "description": "MAnagement PLatform for animal Experiments on CerebroVascular Diseases. 面向 tMCAO 等脑血管病动物实验的全流程管理工具，支持动物档案、实验流程、任务调度与数据分析。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F6F9",
+  "theme_color": "#2D6CDF",
+  "lang": "zh-CN",
+  "version": "3.0.0",
+  "categories": ["medical", "productivity", "utilities"],
+  "icons": [
+    { "src": "assets/icons/icon-design-a.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/icons/png/icon-design-a-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/icons/png/icon-design-a-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/icons/png/apple-touch-icon-180.png", "sizes": "180x180", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-design-b.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "assets/icons/icon-design-c.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "assets/icons/icon-design-d.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "assets/icons/icon-design-e.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
